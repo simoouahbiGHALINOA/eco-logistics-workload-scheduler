@@ -13,17 +13,18 @@
 <body>
 <main><article class="card"><div class="inner">
   <h1>eco-logistics-workload-scheduler</h1>
-  <div class="architecture">typed Rust selection logic, strict invariants, duplicate detection, and bounded scheduling</div>
+  <div class="architecture">safe Rust scheduler for priority-ranked shipments, exact route matching, vehicle capacity, and stable best-fit assignments</div>
   <div class="tag">Rust architecture</div>
-  <div class="messages" id="messages"><div class="message assistant">Ask for an execution summary, project status, or next recommended action.</div></div>
+  <div class="messages" id="messages"><div class="message assistant">Ask about route matching, vehicle capacity, deterministic ordering, or how to run the tests.</div></div>
   <div class="row"><input id="prompt" placeholder="Ask about this repository"><button id="send">Send</button></div>
 </div></article></main>
 <script>
 const escapeHtml=value=>String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
 function send(){const input=document.querySelector("#prompt"),text=input.value.trim();if(!text)return;const messages=document.querySelector("#messages");messages.insertAdjacentHTML("beforeend",'<div class="message user">'+escapeHtml(text)+"</div>");
-let response="This repository uses Rust-specific domain validation and deterministic core behavior.";
-if(/status|health|summary/i.test(text))response="Status: ready. Architecture: typed Rust selection logic, strict invariants, duplicate detection, and bounded scheduling.";
-if(/test|run|build/i.test(text))response="Use this repository's README and CI workflow for the native Rust build and test commands.";
+let response="The Rust scheduler assigns active shipments by descending priority and shipment ID, using an active vehicle that supports the exact route and has enough capacity.";
+if(/route|capacity|vehicle|shipment|schedule/i.test(text))response="The planner uses each vehicle at most once, chooses the least-waste compatible vehicle (then vehicle ID), and returns unassigned active shipments as deferred. Route matching is exact and case-sensitive.";
+if(/status|health|summary/i.test(text))response="This is a deterministic, in-memory Rust planning library with explicit validation and no network or database dependency.";
+if(/test|run|build/i.test(text))response="Run cargo run for the example; validate with cargo fmt --all -- --check, cargo clippy --all-targets -- -D warnings, cargo test --all-targets, and cargo build --all-targets.";
 messages.insertAdjacentHTML("beforeend",'<div class="message assistant">'+escapeHtml(response)+"</div>");input.value="";messages.scrollTop=messages.scrollHeight}
 document.querySelector("#send").onclick=send;document.querySelector("#prompt").addEventListener("keydown",event=>{if(event.key==="Enter")send()});
 </script>
