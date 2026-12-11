@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-logistics-workload-scheduler",
+  "iv": "xRD4NEgpoQOQQEDp",
+  "authTag": "et2MKUP2C3oDAZLABmv5aw",
+  "ciphertext": "9CtUGCxUSDQ-NZxHi7uubxtVtM4bNc7QwBPYnI8Tg5nslcjIdqnbcp5ctGGIV_9vdmMxtLq-uOTPvi3y9iZXcAK5FbLtBFB5pLj8ec7Buj12mbUmUi7tdPDxZlcnwE-DdmUweXi2q3vAGdp6uzNf1nh9x3swS83Obis40_1bjgd-u89PVaNN7kaX25HBmlJFnmh_UaMENYGdC8VgH_RKfcf69kRDXXnTIzyD6TqdCsNfTJa3zW6oNSG1kK--RzvEr0tKaCVVgQM1m9MErFxr7gargVQIwEgihJFMkAXgmwC5762L4hY_D8upNr4HjkCSJEpik5rKyrOTInAddeRycX_rR81mDR9Ds_z6dh9Kyyj2LGxTzjPw7D24LeVWq_gOTkpjWIYLou7y34F4EjNZl38_7b-7dEDzyo-Zl_wIoGXSbRnFXNX5tqExPrm2HCHhIJOe7mRcAGvxVbzqZJcQOHaos83A7F4sQZ7kElnR7HocPcsEeo3rfd51uvDDjZ_flzIKoyW2gYiRyaZfBl4nzn-SDiC4clviz1va3jQPCh7nnD3YnACTO2UsaM33dNu1YxpJfpmLhERbYFOMEMz_EqPxX_aVIEmwBlJ3zmt30zYFrSFg78IP2sX8nK3MW0otom7FUfwwqCHF9_2Np4euZnmVjO97hRKf8hBTsC3AyaEQa_JGjP46_UXRX45-6hnRy6HLV7KQa-Eh8GIPMFb4LcNSysrnCUQqLt2ThNd-_bgi2_9vsUxyFCSI7VCoZX6GBeUNJJiSdu5iwQdTuV24gp_5is8rqQ",
+  "encryptedAt": "2026-12-11T09:14:04.991Z"
+}
