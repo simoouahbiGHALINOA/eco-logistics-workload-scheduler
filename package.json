@@ -1,5 +1,5 @@
 {
-  "name": "eco-logistics-workload-scheduler",
+  "name": "@eco/logistics-workload-scheduler",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
